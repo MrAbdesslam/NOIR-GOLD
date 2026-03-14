@@ -1,0 +1,8 @@
+/* Styles are injected inline via App.jsx <style> tag */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
